@@ -20,13 +20,13 @@ Technolegy that we used:
 4) Joomla
 
 How to get the website - step by step:
-1) Clone to the repository, use the command: git clone URL
-2) Pull the scripts from the repositury by the command: git pull.
-3) Run the script setup. Use the command: ./setup.sh.
-4) Run the script restore. Use the command: ./restore.sh.
-5) When finnishing at the website run the script backup. Use the command: ./backup.sh.
-6) Run the script cleanup. Use the command: ./cleanup.sh.
+1) Clone to the repository, use the command: git clone URL. You will need to enter your username and personal access token.
+2) Change the directory to the file by using the command: /home/devtools/Final_Project.
+4) Run the script setup. Use the command: ./setup.sh.
+5) Run the script restore. Use the command: ./restore.sh.
+6) When finnishing at the website run the script backup. Use the command: ./backup.sh.
+7) Run the script cleanup. Use the command: ./cleanup.sh.
 
 Information:
 Sometimes the website is not uploading imidiatly. Try to go to the website cuple of times untill it loads.
-If when trying to run the restore script and getting a error try to run it again.
+If when trying to run the restore script and getting a error try to run it again untill it does not show an error.
