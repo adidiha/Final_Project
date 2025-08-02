@@ -20,7 +20,7 @@ Technolegy that we used:
 4) Joomla
 
 How to get the website - step by step:
-1) Clone to the repository, use the command: git clone URL. You will need to enter your username and personal access token.
+1) Clone to the repository, use the command: git clone https://github.com/adidiha/Final_Project.git. You will need to enter your username and personal access token.
 2) Change the directory to the file by using the command: /home/devtools/Final_Project.
 4) Run the script setup. Use the command: ./setup.sh.
 5) Run the script restore. Use the command: ./restore.sh.
