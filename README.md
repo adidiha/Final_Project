@@ -20,12 +20,13 @@ Technolegy that we used:
 4) Joomla
 
 How to get the website - step by step:
-1) clone
-2) chang the mod of all the scripts by using - chmod +x name.sh
-3) run the script setup. Use the command: ./name.sh.
-4) run the script restore. Use the command: ./name.sh.
-5) when finnishing at the website run the script backup. Use the command: ./name.sh.
-6) run the script cleanup. Use the command: ./name.sh.
+1) Clone to the repository, use the command: git clone URL
+2) Pull the scripts from the repositury by the command: git pull.
+3) Run the script setup. Use the command: ./setup.sh.
+4) Run the script restore. Use the command: ./restore.sh.
+5) When finnishing at the website run the script backup. Use the command: ./backup.sh.
+6) Run the script cleanup. Use the command: ./cleanup.sh.
 
 Information:
-sometimes the website is not uploading imidiatly. try to go to the website cuple of times untill it loads.
+Sometimes the website is not uploading imidiatly. Try to go to the website cuple of times untill it loads.
+If when trying to run the restore script and getting a error try to run it again.
