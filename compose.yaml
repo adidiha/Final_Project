@@ -1,0 +1,40 @@
+services:
+  joomla:
+    image: joomla
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      JOOMLA_DB_HOST: db
+      JOOMLA_DB_USER: root
+      JOOMLA_DB_PASSWORD: my-secret-pw
+      JOOMLA_DB_NAME: joomla_db
+      JOOMLA_SITE_NAME: joomla
+      JOOMLA_ADMIN_USER: demoadmin
+      JOOMLA_ADMIN_USERNAME: demoadmin
+      JOOMLA_ADMIN_PASSWORD: secretpassword
+      JOOMLA_ADMIN_EMAIL: joomla@example.com
+    volumes:
+      - joomla_data:/var/www/html
+    networks:
+      - joomla_network
+    depends_on:
+      - db
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: joomla_db
+      MYSQL_ROOT_PASSWORD: my-secret-pw
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - joomla_network
+
+volumes:
+  joomla_data:
+  db_data:
+
+networks:
+  joomla_network:
+
